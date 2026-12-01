@@ -1,0 +1,30 @@
+MatchTime,IP,Port,Region,MatchMode,MatchDuration,InitialDelay(ms),MinDelay(ms),AvgDelay(ms),MaxDelay(ms),MaxLossRate
+2026/11/26 18:14:09,34.176.150.76,5735,Chile-Region Metropolitana de Santiago-Santiago,Client-server,00:14:24,43,24,32,43,0.4%
+2026/11/26 18:14:09,34.176.150.76,5735,Chile-Region Metropolitana de Santiago-Santiago,Client-server,00:14:24,43,25,32,43,0.4%
+2026/11/26 18:29:58,34.176.150.76,5735,Chile-Region Metropolitana de Santiago-Santiago,Client-server,00:17:19,39,25,32,55,0.8%
+2026/11/26 18:50:05,34.176.148.83,5735,Chile-Region Metropolitana de Santiago-Santiago,Client-server,00:07:14,42,25,33,60,0.4%
+2026/11/26 18:50:05,34.176.148.83,5735,Chile-Region Metropolitana de Santiago-Santiago,Client-server,00:07:15,42,26,32,60,0.4%
+2026/11/26 19:03:27,181.89.166.6,9180,Argentina-Tucuman-San Miguel de Tucuman,peer-peer,00:12:40,36,22,31,55,0.0%
+2026/11/26 19:03:27,181.89.166.6,9180,Argentina-Tucuman-San Miguel de Tucuman,peer-peer,00:12:40,36,22,31,55,0.0%
+2026/11/26 19:19:37,181.97.219.200,40902,Argentina-Salta-Salta,peer-peer,00:18:36,37,27,35,45,0.0%
+2026/11/26 19:19:38,181.97.219.200,40902,Argentina-Salta-Salta,peer-peer,00:18:36,37,27,35,45,0.0%
+2026/11/26 19:45:25,189.76.69.215,16152,Brazil-Minas Gerais-Belo Horizonte,peer-peer,00:13:40,51,44,51,62,0.4%
+2026/11/26 19:45:25,189.76.69.215,16152,Brazil-Minas Gerais-Belo Horizonte,peer-peer,00:13:40,51,44,51,62,0.4%
+2026/11/26 20:00:58,187.40.70.175,5196,Brazil-Bahia-Barreiras,peer-peer,00:17:27,109,92,99,113,0.0%
+2026/11/26 20:00:58,187.40.70.175,5196,Brazil-Bahia-Barreiras,peer-peer,00:17:27,109,92,99,113,0.0%
+2026/11/27 14:13:23,143.105.157.184,23995,Peru-Lima-Lima,peer-peer,00:16:54,84,73,85,208,87.1%
+2026/11/27 14:13:23,143.105.157.184,23995,Peru-Lima-Lima,peer-peer,00:16:54,84,73,85,208,87.1%
+2026/11/27 14:35:14,131.196.109.94,57165,Brazil-Ceara-Aratuba,peer-peer,00:08:51,79,74,81,87,0.4%
+2026/11/27 14:35:14,131.196.109.94,57165,Brazil-Ceara-Aratuba,peer-peer,00:08:51,79,74,81,87,0.4%
+2026/11/27 14:49:02,190.232.106.119,59700,Peru-Arequipa-Yura,peer-peer,00:19:28,77,70,81,509,0.0%
+2026/11/27 14:49:02,190.232.106.119,59700,Peru-Arequipa-Yura,peer-peer,00:19:29,77,70,81,509,0.0%
+2026/11/27 16:21:18,8.243.73.206,52776,Colombia-Valle del Cauca-Buenaventura,peer-peer,00:18:01,103,95,103,115,57.8%
+2026/11/27 16:21:18,8.243.73.206,52776,Colombia-Valle del Cauca-Buenaventura,peer-peer,00:18:01,103,95,103,115,57.8%
+2026/11/27 16:43:27,179.62.85.237,10690,Argentina-Tierra del Fuego-Rio Grande,peer-peer,00:18:21,59,53,61,70,0.0%
+2026/11/27 16:43:27,179.62.85.237,10690,Argentina-Tierra del Fuego-Rio Grande,peer-peer,00:18:21,59,53,61,70,0.0%
+2026/11/27 17:06:52,34.176.128.42,5735,Chile-Region Metropolitana de Santiago-Santiago,Client-server,00:16:48,55,25,34,55,0.4%
+2026/11/27 17:06:52,34.176.128.42,5735,Chile-Region Metropolitana de Santiago-Santiago,Client-server,00:16:48,55,26,33,55,0.4%
+2026/11/27 17:24:09,34.176.128.42,5735,Chile-Region Metropolitana de Santiago-Santiago,Client-server,00:07:32,40,26,33,51,0.4%
+2026/11/27 17:24:09,34.176.128.42,5735,Chile-Region Metropolitana de Santiago-Santiago,Client-server,00:07:32,40,27,35,51,0.4%
+2026/11/27 17:32:05,34.176.150.76,5735,Chile-Region Metropolitana de Santiago-Santiago,Client-server,00:17:35,39,25,33,55,2.7%
+2026/11/27 17:32:04,34.176.150.76,5735,Chile-Region Metropolitana de Santiago-Santiago,Client-server,00:17:36,39,26,34,55,2.7%

@@ -1,0 +1,41 @@
+[Version tag] Ver. Aug 13 2026 15:33:39 
+eFootball Toolkit Instructions:
+Includes various tools from the https://t.me/efootballCheaterReport channel.
+Warning: Several tools employ WinDivert, perform DNS redirection, or manipulate window behaviors, thus requiring admin rights. Some antivirus programs may generate false positives.
+
+install_this_first_npcap-1.83.exe: First, install Npcap with default settings. Ensure "Install Npcap in WinPcap API-compatible Mode" is checked.
+
+eFootball_network_monitor_Q143552766 detail info is in the readme directory..
+
+3.eFootball_forcep2p_byportsanddns_QG143552766.exe: Uses DNS blocking to force Konami to use peer-to-peer (P2P) mode for matches. This method is not guaranteed to work and may result in longer matchmaking times. Use as needed. Requires administrator privileges; the tool will automatically request elevation.
+
+eFootball_Region_Selector_Q143552766.exe: Allows users to select the server region for matches. This program must be placed in the same directory as eFootball_network_monitor and used together. Due to the use of WinDivert, many security software may falsely flag it. Requires administrator privileges; the tool will automatically request elevation.
+
+eFootball_launcher_as_ultrawide_Q143552766.exe: Launches the eFootball game and adjusts the game height based on parameters to simulate an ultrawide screen effect on standard displays. Also improves game priority and disables MPO. Requires administrator privileges; the tool will automatically request elevation.
+
+eFootball_Thursday_helper: This program will test the latency of eFootball Thursday update servers and help you modify your hosts file to point to the best performing server.
+
+Check_eFootball_connection.bat: Checks the current network usage of the game. Use this if you frequently experience disconnections. Try to analyze the status.
+
+efootballfirewallrule.bat: Adds firewall rules to prevent TCP mode matches.
+
+overlap.exe is a plugin used by eFootball_network_monitor for overlay display. It can be deleted if not needed.
+
+speedtest.txt  contains Konami's speed test server list, which is also used by eFootball_Region_Selector. If eFootball servers change, the eFootball_network_monitor tool will automatically update this file after running for a period of time. Additionally, the servers will be automatically sorted based on the user's latency.
+
+
+
+eFootball工具包说明：
+包含了https://t.me/efootballCheaterReport 频道各种工具
+
+1.install_this_first_npcap-1.82.exe    首先安装npcap，默认安装即可。必须确保"install Npcap in WinPcap API-compatible Mode"
+2.eFootball_network_monitor_Q143552766.exe 该工具具体说明，以及主机用户的用法在Readme目录。
+3.3.eFootball_forcep2p_byportsanddns_QG143552766.exe   利用DNS屏蔽的方式强制科乐美用点对点的方式对战，该方法并非一定生效，且会导致匹配等待时间很长。根据自己的需要选择。需要管理员权限，运行时会自动申请提权
+4..eFootball_Region_Selector_Q143552766.exe  用户可以选择对战所处的服务器区域，该程序必须与eFootball_network_monitor同目录，并配套使用，由于使用了windivert，很多安全软件会有误报。需要管理员权限，运行时会自动申请提权
+5.eFootball_launcher_as_ultrawide_Q143552766.exe  启动eFootball游戏，根据参数调整游戏高度，在普通屏上模拟出超宽屏的效果。同时提升游戏优先级、禁止MPO。 需要管理员权限，运行时会自动申请提权
+6.Check_eFootball_connection.bat 查看当前游戏使用网络的情况， 如果频繁遇到断线，可以试试
+7.efootballfirewallrule.bat 增加防火墙设置，避免出现TCP模式的对战，
+
+overlap.exe 是eFootball_network_monitor用到的overlap方式显示插件，如果不需要，可以直接删除
+
+speedtest.txt 文件是科乐美用户测速的服务器列表， 同时eFootball_Region_Selector也需要用到此文件。如果eFootball服务器发生变化，只要eFootball_network_monitor工具运行一段时间后会自动更新，且会根据用户的延迟情况自动排序。
